@@ -1,4 +1,4 @@
-# Regression-Hands-On
+# House-Pricing-Kaggle
 
 A hands-on regression project that predicts house sale prices for the Kaggle competition
 [Housing Prices Competition for Kaggle Learn Users](https://www.kaggle.com/competitions/home-data-for-ml-course)
