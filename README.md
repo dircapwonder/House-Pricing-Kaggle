@@ -174,7 +174,7 @@ the notebook. That file can be uploaded on the competition's "Submit Predictions
 ## Repository Structure
 
 ```
-Regression-Hands-On
+House-Pricing-Kaggle
 ├── .gitattributes                    # Git attributes (text / line-ending handling)
 ├── .gitignore                        # keeps data files and local files out of the repository
 ├── README.md                         # project documentation
